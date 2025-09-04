@@ -1,0 +1,17 @@
+.sec1 {
+    background-color: #d2f5fa;
+    padding: 20px;
+box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.sec2 {
+    background-color: #f7d8a7; 
+    padding: 20px;
+box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.sec3 {
+    background-color: #cbfa96; 
+    padding: 20px;
+box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
